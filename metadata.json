@@ -1,0 +1,8 @@
+{
+  "name": "Remix: PicToPage",
+  "description": "Convert website screenshots and images into functional code and live web designs instantly using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
